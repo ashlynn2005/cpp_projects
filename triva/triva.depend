@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1761687852 source:c:\users\001132718\triva\question.cpp
+	<iostream>
+	"Question.h"
+
+1761687817 c:\users\001132718\triva\question.h
+	<iostream>
+
